@@ -1,0 +1,21 @@
+name = "bagdad-market"
+main = "worker.js"
+compatibility_date = "2026-11-29"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*", "/img/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bagdad-market-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "bagdad-market-images"
+
+[vars]
+SHOP_PHONE = "33754039608"
